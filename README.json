@@ -1558,7 +1558,7 @@
                     "open_issues": 11,
                     "owner": "ad-freiburg",
                     "repo": "pfaedle",
-                    "stars": 301,
+                    "stars": 302,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:35:33.758Z"
@@ -2035,11 +2035,11 @@
                     "id": 918287261,
                     "language": "Python",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-27T16:23:06Z",
-                    "open_issues": 9,
+                    "last_commit": "2026-11-29T14:40:52Z",
+                    "open_issues": 6,
                     "owner": "c2g-dev",
                     "repo": "city2graph",
-                    "stars": 2060,
+                    "stars": 2064,
                     "topics": [
                       "city2graph",
                       "geoai",
@@ -2362,7 +2362,7 @@
                     "id": 1288847801,
                     "language": "HTML",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T14:47:13Z",
+                    "last_commit": "2026-11-29T14:48:13Z",
                     "open_issues": 26,
                     "owner": "ChelseaKR",
                     "repo": "gtfs-scorecard",
@@ -3981,8 +3981,8 @@
                     "id": 1367417876,
                     "language": "TypeScript",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-27T00:45:26Z",
-                    "open_issues": 1,
+                    "last_commit": "2026-11-29T03:46:56Z",
+                    "open_issues": 2,
                     "owner": "gtfs-zone",
                     "repo": "gtfs-zone-rt-viewer",
                     "stars": 1,
@@ -4703,7 +4703,7 @@
                 "open_issues": 246,
                 "owner": "graphhopper",
                 "repo": "graphhopper",
-                "stars": 6837,
+                "stars": 6839,
                 "topics": [
                   "astar",
                   "dijkstra",
@@ -4926,7 +4926,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:37:30Z",
-                "open_issues": 219,
+                "open_issues": 221,
                 "owner": "MobilityData",
                 "repo": "mobility-database-catalogs",
                 "stars": 355,
@@ -5114,8 +5114,8 @@
                 "id": 188310320,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T14:08:12Z",
-                "open_issues": 23,
+                "last_commit": "2026-11-29T12:55:30Z",
+                "open_issues": 22,
                 "owner": "interline-io",
                 "repo": "transitland-lib",
                 "stars": 53,
@@ -5514,11 +5514,11 @@
                     "id": 12888993,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T16:18:34Z",
-                    "open_issues": 3863,
+                    "last_commit": "2026-11-29T15:30:07Z",
+                    "open_issues": 3862,
                     "owner": "home-assistant",
                     "repo": "core",
-                    "stars": 92497,
+                    "stars": 92525,
                     "topics": [
                       "asyncio",
                       "hacktoberfest",
@@ -5548,7 +5548,7 @@
                     "open_issues": 114,
                     "owner": "grote",
                     "repo": "Transportr",
-                    "stars": 1174,
+                    "stars": 1173,
                     "topics": [
                       "android-app",
                       "map",
@@ -5618,7 +5618,7 @@
                     "id": 131281613,
                     "language": "C++",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T16:05:27Z",
+                    "last_commit": "2026-11-29T13:25:15Z",
                     "open_issues": 0,
                     "owner": "KDE",
                     "repo": "itinerary",
@@ -6206,6 +6206,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "À portée de tram",
+                  "description": "Interactive travel-time maps for 25 cities in France, Belgium and Canada: pick a departure and the city is colored by travel time by tram and metro (optionally bus), with isochrones and a detailed itinerary. Times are computed from GTFS timetables (median ride times, waits from headways, branch-aware waits, published transfer times). Open-source on GitHub.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Carte interactive des temps de trajet en tram à Montpellier",
+                    "homepage": "https://tram.camilleroux.com/",
+                    "id": 1403710282,
+                    "language": "HTML",
+                    "license": "NOASSERTION",
+                    "last_commit": "2026-10-12T13:28:41Z",
+                    "open_issues": 3,
+                    "owner": "camilleroux",
+                    "repo": "montpellier-temps-transport",
+                    "stars": 17,
+                    "topics": []
+                  },
+                  "first_seen": "2026-11-27T17:39:09.725Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "TNExT",
                   "description": "Transit Network Explorer Tool (TNExT) is a web-based software tool developed for the visualization, analysis, and reporting of regional and statewide transit networks in the state of Oregon.",
                   "children": [],
@@ -6224,27 +6245,6 @@
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:35:33.758Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "À portée de tram",
-                  "description": "Interactive travel-time maps for 25 cities in France, Belgium and Canada: pick a departure and the city is colored by travel time by tram and metro (optionally bus), with isochrones and a detailed itinerary. Times are computed from GTFS timetables (median ride times, waits from headways, branch-aware waits, published transfer times). Open-source on GitHub.",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Carte interactive des temps de trajet en tram à Montpellier",
-                    "homepage": "https://tram.camilleroux.com/",
-                    "id": 1403710282,
-                    "language": "HTML",
-                    "license": "NOASSERTION",
-                    "last_commit": "2026-10-12T13:28:41Z",
-                    "open_issues": 2,
-                    "owner": "camilleroux",
-                    "repo": "montpellier-temps-transport",
-                    "stars": 16,
-                    "topics": []
-                  },
-                  "first_seen": "2026-11-27T17:39:09.725Z"
                 },
                 {
                   "node_type": "item",
@@ -6356,7 +6356,7 @@
                     "open_issues": 13,
                     "owner": "ad-freiburg",
                     "repo": "loom",
-                    "stars": 319,
+                    "stars": 320,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:35:33.758Z"
@@ -6479,7 +6479,7 @@
                 "id": 1331383709,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-26T13:15:24Z",
+                "last_commit": "2026-11-28T22:10:08Z",
                 "open_issues": 0,
                 "owner": "veodyn",
                 "repo": "veodyn-ce",
@@ -6622,10 +6622,10 @@
                 "language": "Java",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T16:29:07Z",
-                "open_issues": 173,
+                "open_issues": 176,
                 "owner": "opentripplanner",
                 "repo": "OpenTripPlanner",
-                "stars": 2786,
+                "stars": 2788,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:35:33.758Z"
@@ -6881,7 +6881,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:24:10.380Z",
+    "last_updated": "2026-11-29T16:30:31.780Z",
     "original_repository_info": {
       "archived": false,
       "description": "Community list of transit APIs, apps, datasets, research, and software :bus::star2::train::star2::steam_locomotive:",
@@ -6890,7 +6890,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-26T20:17:29Z",
-      "open_issues": 45,
+      "open_issues": 48,
       "owner": "MobilityData",
       "repo": "awesome-transit",
       "stars": 1872,
